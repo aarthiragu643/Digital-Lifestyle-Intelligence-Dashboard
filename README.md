@@ -2,31 +2,42 @@
 
 ## 📌 Project Overview
 
-This Power BI dashboard analyzes global digital lifestyle trends, including internet usage, screen time, learning hours, device preferences, and user behavior across different countries and age groups.
+The Digital Lifestyle Intelligence Dashboard is an interactive Power BI project designed to analyze global digital behavior. It provides insights into internet usage patterns, screen time, learning activities, application usage, and device preferences across different countries and age groups through dynamic visualizations and interactive reports.
 
 ## 📊 Dashboard Features
 
-- Total Digital Users
-- Total Countries
-- Average Screen Time
-- Learning Hours
-- Total Apps
-- Country, Age Group, and Gender slicers
-- Internet usage by category
-- Device usage analysis
-- Screen time trend
-- User distribution by country
+- Interactive KPI Cards
+- Country, Age Group & Gender Filters
+- Internet Usage Analysis
+- Screen Time Trends
+- Device Usage Distribution
+- Learning Categories Analysis
+- Most Used Applications
+- Global User Distribution
+- Dynamic Visualizations
 
 ## 🛠 Tools Used
 
 - Power BI
 - Microsoft Excel
 - DAX
+- Power Query
 - Data Modeling
+
+## 🌟 Key Highlights
+
+- 🌍 Analyze digital lifestyle trends across multiple countries.
+- 👥 Compare internet usage by different age groups and genders.
+- 📱 Identify the most frequently used applications.
+- ⏱ Monitor average daily screen time and user engagement.
+- 💻 Compare mobile and desktop device usage.
+- 📚 Explore learning platform usage and study behavior.
+- 📈 Track digital activity using interactive charts and KPIs.
+- 🎛 Filter the entire dashboard dynamically using slicers.
 
 ## 📷 Dashboard Preview
 
-(Add your screenshot here after uploading)
+*(Add your dashboard screenshot here after uploading.)*
 
 ## 📁 Files
 
@@ -35,5 +46,4 @@ This Power BI dashboard analyzes global digital lifestyle trends, including inte
 
 ## 👩‍💻 Created By
 
-Arthi
-
+**Arthi**
